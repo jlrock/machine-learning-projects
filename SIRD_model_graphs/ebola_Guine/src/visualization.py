@@ -5,7 +5,7 @@ from IPython.display import HTML
 from .config import *
 
 def plotar_grafico(df_dados: pd.DataFrame, titulo: str, y_scale: str, y_lim: tuple[2]):
-    fig, ax = plt.subplots(figsize=(10,6))
+    fig, ax = plt.subplots(figsize=(8, 6))
     ax.set_xlim(0, len(df_dados) - 1)
     ax.set_ylim(*y_lim)
     ax.set_yscale(y_scale)

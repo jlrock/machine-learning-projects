@@ -14,6 +14,12 @@ x = np.array([1.0, 0.0, 0.0, 0.0])
 dias = 100
 historico = [x]
 
+print('\nVetor do estado inicial:')
+print(x)
+print('\nMatriz de transição de estados:')
+print(A)
+print()
+
 for t in range(dias):
     x = A @ x
     historico.append(x)
@@ -39,7 +45,7 @@ def atualizar(frame):
     return linhas
 
 # Criação da animação
-ani = FuncAnimation(fig, atualizar, frames=len(historico), interval=30, blit=True, repeat=True, repeat_delay=3000)
+ani = FuncAnimation(fig, atualizar, frames=len(historico), interval=30, blit=True, repeat=True, repeat_delay=5000)
 
 plt.grid(True, linestyle='--', alpha=0.5)
 plt.show()
